@@ -1,0 +1,61 @@
+How to install openmp on ubuntu 18.04
+-------------------------------------
+a) sudo apt update
+b) sudo apt install build-essential gcc g++
+c) sudo apt install libomp-dev
+
+To verify that OpenMP is available within your gcc compiler, you can
+run this command to check preprocessor macros for OpenMP support:
+
+> echo | cpp -fopenmp -dM | grep -i openmp
+
+OpenMP was started in the late 1990s by a group of vendors, Intel, and
+the U.S. Department of Energy, who formed the OpenMP Architecture
+Review Board (ARB) to develop the standard. The first API
+specification, OpenMP for Fortran 1.0, was published by the ARB in
+October 1997, with the C/C++ standard following the next year in
+1998. The ARB has since managed and evolved the specification,
+incorporating features such as task parallelism and support for
+accelerators over time. OpenMP was originally created to provide an
+open specification for multiprocessing through multi-threaded, shared
+memory parallelism, combining efforts from hardware and software
+industry, government, and academia stakeholders.
+
+
+The OpenCilk project originated at the Massachusetts Institute of
+Technology (MIT), where the original Cilk parallel programming
+language was developed starting in 1994. Cilk was designed as a
+multithreaded programming extension to the C language by Charles
+E. Leiserson and colleagues at the MIT Laboratory for Computer
+Science. The project grew out of multiple research efforts combined in
+April 1994 and the first compiler release came in September 1994. In
+2006, anticipating the rise of multicore processors, Cilk was spun off
+into the startup company Cilk Arts to develop and commercialize an
+enhanced version called Cilk++, which later was acquired by
+Intel. After Intel discontinued Cilk Plus support around 2017, MIT
+revived and developed the open-source OpenCilk project, aiming to
+provide a modular, extensible, and research-friendly platform for Cilk
+multithreaded programming.
+
+1. Discuss openmp and opencilk.
+2. Show a quick example on matrix multiplication. Show difference
+between sequential and parallel executions.
+3. Discuss omp_parallel_region.c to show how to create parallel regions.
+4. Discuss omp_set_num_threads.c to show how to set the number of threads.
+5. Discuss Master Thread versus Single Thread.
+6. Discuss barrier synchronization (barrier_no.c and barrier.c).
+7. Discuss sections (omp_section.c).
+8. Discuss nested parallelism (omp_set_nested.c).
+9. Discuss parallelization for loops (omp_parallelize_for_loop.c) and
+(omp_parallelize_for_loop_2.c).
+10. Discuss schedulig policies (omp_parallelize_for_loop_1.c and omp_parallelize_for_loop_2.c)
+11. Discuss collapsing loops (omp_collapse.c, omp_collapse_1.c, omp_collapse_2.c)
+12. Discuss no_wait clause (omp_nowait_1.c).
+13. Discuss parallelism overhead (omp_parallelism_overhead_1.c).
+14. Discuss race conditions (omp_race_condition_1.c, omp_race_condition_2.c, omp_race_condition_3.c).
+15. Discuss firstprivate, lastprivate (omp_race_condition_firstprivate_lastprivate_1.c)
+16. Discuss the dot product (omp_dot_product.c)
+17. Discuss the different reduction operators (Sum, Subtraction, Product, Bitwise AND, Bitwise OR, Bitwise XOR, ...
+18. Discuss atomic and critical operators. Show that reduction is the quickest.
+19. Discuss Monte Carlo PI computation (omp_pi_calculation_monte_carlo_1.c)
+20. Discuss Monte Carlo integration (omp_integration_monte_carlo_1.c)
